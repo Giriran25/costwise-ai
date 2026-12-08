@@ -1,0 +1,46 @@
+reporting:
+  currency_code: INR
+  currency_symbol: "₹"
+  decimal_places: 8
+
+currency_conversion:
+  # Reporting currency units per one unit of source currency
+  rates_to_reporting_currency:
+    INR: "1"
+    USD: null
+
+  rate_source: null
+  rate_date: null
+
+
+llm:
+
+  small:
+    provider: null
+    model: null
+    pricing_currency: USD
+    input_per_million_tokens: null
+    output_per_million_tokens: null
+
+  strong:
+    provider: null
+    model: null
+    pricing_currency: USD
+    input_per_million_tokens: null
+    output_per_million_tokens: null
+
+
+local_compute:
+  pricing_currency: INR
+  cpu_instance_per_hour: null
+  storage_per_gb_month: null
+
+
+infrastructure:
+  pricing_currency: INR
+  monthly_fixed_cost: null
+  expected_monthly_conversations: null
+
+
+knowledge_base:
+  amortization_conversations: null

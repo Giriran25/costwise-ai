@@ -1,0 +1,53 @@
+baseline:
+
+  retrieval:
+    strategy: vector
+    vector_top_k: 20
+    reranker_enabled: true
+    final_context_chunks: 5
+
+  memory:
+    strategy: full_history
+
+  cache:
+    exact_enabled: false
+    semantic_enabled: false
+
+  router:
+    enabled: false
+    default_model: strong
+
+  generation:
+    temperature: 0
+    max_output_tokens: 400
+
+
+optimized:
+
+  retrieval:
+    strategy: hybrid
+    vector_top_k: 20
+    keyword_top_k: 20
+    rrf_enabled: true
+    rrf_k: 60
+    reranker_enabled: true
+    rerank_top_k: 20
+    final_context_chunks: 4
+
+  memory:
+    strategy: structured_plus_recent
+    max_recent_turns: 2
+
+  cache:
+    exact_enabled: true
+    semantic_enabled: true
+
+  router:
+    enabled: true
+    simple_model: small
+    complex_model: strong
+    fallback_model: strong
+
+  generation:
+    temperature: 0
+    max_output_tokens: 400
